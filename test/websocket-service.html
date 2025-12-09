@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<script>
+  const token='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiMSIsInVzZXJfbmFtZSI6ImFkbWluIiwiZGVwdF9uYW1lIjoiXHU3ODE0XHU1M2QxXHU5MGU4XHU5NWU4Iiwic2Vzc2lvbl9pZCI6IjYzNTkyOTk2LTBhNmItNDQxOS1hNWRhLThkMmM2ZjlkMWEzMCIsImxvZ2luX2luZm8iOnsiaXBhZGRyIjpudWxsLCJsb2dpbkxvY2F0aW9uIjoiXHU2NzJhXHU3N2U1IiwiYnJvd3NlciI6IkNocm9tZSAxMzYiLCJvcyI6Ik1hYyBPUyBYIDEwIiwibG9naW5UaW1lIjoiMjAyNS0wNS0yOSAxNjozNzoyMyJ9LCJleHAiOjE3NTM2OTE4NDN9.Ire0l3kyrizjf9GDxJdPmkR19tlv1GUxuF9G100k5D0'
+  const url='ws://localhost:9099'
+
+  var socket;
+  function connect(){
+    socket=new WebSocket(url+"/system/app/chat/ws?token="+token);
+    socket.onopen = () => {
+      console.info("登录成功");
+    };
+    socket.onmessage = (event) => {
+    console.log(event.data);
+    const d=JSON.parse(event.data)
+    appendMessage("<=="+JSON.stringify(d,null,2));
+  };
+
+  socket.onerror = (error) => {
+    console.error("WebSocket 错误:", error);
+    appendMessage("WebSocket 错误: " + error);
+  };
+
+  socket.onclose = () => {
+    console.log("WebSocket 连接已关闭");
+    appendMessage("WebSocket 连接已关闭");
+  };
+  }
+  function disconnect(){
+    socket.close();
+  }
+
+  function appendMessage(message) {
+    const contentElement = document.getElementById("content");
+    contentElement.innerHTML += `<p>${message}</p>`;
+  }
+  function sendMessage() {
+    const message = document.getElementById("msg").value;
+    socket.send(message);
+    appendMessage("==>" + message);
+  }
+</script>
+<body>
+<pre>
+  {
+  "session_id":"bdd029ec204e11f0b6d71e4b85f918b8",
+  "type":"md",
+  "content": "markdown内容或者file的连接",
+  "to_user_id": "1"
+}
+</pre>
+<textarea id="msg"></textarea>
+<hr/>
+<button onclick="sendMessage();">发送</button>
+<button onclick="connect();">连接</button>
+<button onclick="disconnect();">断开</button>
+<span id="content"></span>
+</body>
+</html>

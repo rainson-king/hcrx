@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MP3音乐播放器</title>
+  <meta charset="utf-8">
+  <style>
+    #controls {
+        margin-top: 20px;
+    }
+  </style>
+  <script>
+    async function playAudio() {
+          try {
+              const response = await fetch('http://localhost:9099/app/chat/postTextToVoiceMp3', {
+                  method: 'POST',
+                  headers: {
+                      'Content-Type': 'application/json'
+                  },
+                  body: JSON.stringify({
+                      text: "你好"
+                  })
+              });
+              if (!response.ok) throw new Error('Network error');
+
+              const blob = await response.blob();
+              const audioURL = URL.createObjectURL(blob);
+              const audioElement = new Audio(audioURL);
+              audioElement.play();
+          } catch (error) {
+              console.error('Error:', error);
+          }
+      }
+  </script>
+</head>
+<body>
+
+<button onclick="playAudio()">播放音频</button>
+</body>
+</html>

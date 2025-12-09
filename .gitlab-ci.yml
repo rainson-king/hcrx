@@ -1,0 +1,83 @@
+include:
+  - project: hcrx/qixiaoding/cicd-templates
+    ref: main
+    file: 
+      - /notify_start.yml          # 引用外部通知模板（开始）
+      - /deploy.yml                # 引用外部部署模板
+      - /notify_end.yml            # 引用外部通知模板（结束）
+
+stages:
+  - notify_start
+  - build_push_clean
+  - deploy
+  - notify_end
+
+# 1. 开始通知
+notify_start:
+  extends: .notify_start
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" || $CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH == "test"'
+
+# 2. 镜像构建推送
+build_push_clean:
+  stage: build_push_clean
+  tags: [shell]
+  cache:
+    key: 
+      files:
+        - requirements-pg.txt  # Python项目依赖文件
+    paths:
+      - requirements-pg.txt    # 缓存依赖清单
+      - .pip-cache/         # 缓存已下载的依赖包（Python用.pip-cache）
+
+  script:
+    - |
+      # ------------------------------ 步骤1：生成3个镜像标签 ------------------------------
+      COMMIT_SHA=$(git rev-parse --short HEAD)          # 短Commit ID
+      BUILD_DATE=$(TZ=Asia/Shanghai date +'%Y-%m-%d-%H-%M-%S')  # 上海时间戳
+      IMAGE_BASE="${ACR_REGISTRY}/${ACR_PROJECT}/${CI_PROJECT_NAME}"  # 镜像基础路径
+      TAG_BRANCH="${IMAGE_BASE}:${CI_COMMIT_BRANCH}"     # 标签1：分支名（如 dev/test/main）
+      TAG_DATE="${IMAGE_BASE}:${CI_COMMIT_BRANCH}-${BUILD_DATE}"  # 标签2：分支-时间戳
+      TAG_SHA="${IMAGE_BASE}:${CI_COMMIT_BRANCH}-${COMMIT_SHA}"  # 标签3：分支名+短SHA，如 dev-a1b2c3d
+
+      # ------------------------------ 步骤2：确保依赖缓存目录存在 ------------------------------
+      mkdir -p .pip-cache  # 确保Runner缓存的依赖目录存在（避免Dockerfile复制失败）
+
+      # ------------------------------ 步骤3：构建镜像（启用Docker层缓存） ------------------------------
+      docker build -f ./docker/Dockerfile -t "${TAG_BRANCH}" -t "${TAG_DATE}" -t "${TAG_SHA}" . 
+
+      # ------------------------------ 步骤4：推送镜像到仓库 ------------------------------
+      docker login --username="${ACR_USERNAME}" "${ACR_REGISTRY}" --password="${ACR_PASSWORD}"
+      docker push "${TAG_BRANCH}"    # 推送分支标签（如 dev）
+      docker push "${TAG_DATE}"      # 推送时间戳标签（如 dev-20240520-153000）
+      docker push "${TAG_SHA}"       # 推送Commit ID标签（如 a1b2c3d）
+      docker logout "${ACR_REGISTRY}"
+
+      # ------------------------------ 步骤5：清理本地镜像（避免占用Runner磁盘） ------------------------------
+      echo "清理本地镜像标签：${TAG_BRANCH}、${TAG_DATE}、${TAG_SHA}"
+      docker rmi -f "${TAG_BRANCH}" "${TAG_DATE}" "${TAG_SHA}" || true  # 忽略清理失败（如镜像已被占用）
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" || $CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH == "test"'
+
+# 3. 部署阶段
+# dev分支部署
+deploy_develop:
+  extends: .deploy
+  variables:
+    RANCHER_DEPLOYMENT_NAME: "develop:admin-python-be" 
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "dev"'
+
+# test分支部署
+deploy_test:
+  extends: .deploy
+  variables:
+    RANCHER_DEPLOYMENT_NAME: "test:admin-python-be"
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "test"'
+
+# 4. 结束通知
+notify_end:
+  extends: .notify_end
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "main" || $CI_COMMIT_BRANCH == "dev" || $CI_COMMIT_BRANCH == "test"'

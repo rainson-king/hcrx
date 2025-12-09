@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SSE 连接控制</title>
+  <style>
+    #connectionStatus {
+      font-weight: bold;
+    }
+    .connected {
+      color: green;
+    }
+    .disconnected {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+<label for="tokenInput">Token:</label>
+<input type="text" id="tokenInput" placeholder="请输入 Token" style="width: 300px;"/>
+
+<button onclick="connect()">连接</button>
+<button onclick="disconnect()">断开</button>
+<button onclick="clearBtn()">清屏</button>
+<p>连接状态：<span id="connectionStatus" class="disconnected">未连接</span></p>
+type:<input type="text" value="md" id="type" />
+to_user_id:<input type="text" value="1" id="toUserId" />
+session_id:<input type="text" value="" id="sessionId" />
+content:<input type="text" value="" id="content" />
+是否json:<input type="checkbox" id="isJson" />
+<button onclick="send_message()">发送</button>
+<h1>实时消息：</h1>
+<div id="messages" style="white-space: pre-wrap;"></div>
+
+<script>
+  let eventSource = null;
+  function connect() {
+    if (eventSource) {
+      alert('已经连接');
+      return;
+    }
+    const token = document.getElementById('tokenInput').value.trim();
+    if (!token) {
+      alert('请输入 Token');
+      return;
+    }
+    const sseUrl = `http://localhost:9099/app/chat/sse/listen?token=${token}&to_user_id=1&session_id=1`;
+    eventSource = new EventSource(sseUrl);
+      document.getElementById('connectionStatus').textContent = '已连接';
+      document.getElementById('connectionStatus').className = 'connected';
+
+    eventSource.onmessage = function(event) {
+      const messagesDiv = document.getElementById('messages');
+      messagesDiv.textContent += JSON.stringify(JSON.parse(event.data)) + '\n';
+    };
+    eventSource.onerror = function(err) {
+      console.error('SSE 错误:', err);
+      alert('连接异常，请检查网络或 Token 是否正确');
+      eventSource.close();
+      eventSource = null;
+      document.getElementById('connectionStatus').textContent = '未连接';
+      document.getElementById('connectionStatus').className = 'disconnected';
+    };
+  }
+  function disconnect() {
+    if (eventSource) {
+      eventSource.close();
+      eventSource = null;
+      document.getElementById('connectionStatus').textContent = '未连接';
+      document.getElementById('connectionStatus').className = 'disconnected';
+    } else {
+      alert('当前没有活动的连接');
+    }
+  }
+  function clearBtn(){
+    console.info("点击了");
+    const messagesDiv = document.getElementById('messages');
+    messagesDiv.textContent = "";
+  }
+
+  function send_message() {
+    const xhr = new XMLHttpRequest();
+    const url = 'http://localhost/api/app/chat/sse/send';
+    const token = document.getElementById('tokenInput').value.trim();
+    if (!token) {
+      alert('请输入 Token');
+      return;
+    }
+    let content = document.getElementById('content').value.trim();
+    if (document.getElementById('isJson').checked) {
+      content=JSON.parse(document.getElementById('content').value.trim());
+    }
+    const data = {
+      type: document.getElementById('type').value.trim(),
+      content: content,
+      to_user_id: document.getElementById('toUserId').value.trim(),
+      session_id: document.getElementById('sessionId').value.trim()
+    };
+    xhr.open('POST', url, true);
+    xhr.setRequestHeader('accept', 'application/json');
+    xhr.setRequestHeader('Authorization', `Bearer ${token}`);
+    xhr.setRequestHeader('Content-Type', 'application/json');
+
+    xhr.onload = function () {
+      if (xhr.status >= 200 && xhr.status < 300) {
+        console.log('成功:', JSON.parse(xhr.responseText));
+      } else {
+        console.error('请求失败:', xhr.statusText);
+      }
+    };
+
+    xhr.onerror = function () {
+      console.error('网络错误');
+    };
+    xhr.send(JSON.stringify(data));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+</head>
+<script>
+  //const token='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNGUyZGFlMzgxY2Y4MTFmMGIwNWMyMjY3OWIyZmEzMGIiLCJ1c2VyX25hbWUiOiIxNzYwMDc3NjYwNCIsInBob25lIjoiMTc2MDA3NzY2MDQiLCJvcGVuaWQiOiJvQmZCVzdHUmU3TWh0RDJ3aHJ1REJ4YWRjZUkwIiwiZXhwIjoxNzUwNjYyMzMyfQ.cvjSwnPBM6hichsWJ2C2eurmnRGe4hIVmKs2Io6piW8'
+  const token='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZmUzZWNlOTgzYzMyMTFmMDhlNWZiNjRiNDhjNGU2NDIiLCJ1c2VyX25hbWUiOiIxNzYwMDc3NjYwNCIsInBob25lIjoiMTc2MDA3NzY2MDQiLCJzZXNzaW9uX2lkIjoiMWQ5OWIyZGE0MTI5MTFmMDk0MmZhY2RlNDgwMDExMjIiLCJvcGVuaWQiOiJvQmZCVzdHUmU3TWh0RDJ3aHJ1REJ4YWRjZUkwIiwidW5pb25faWQiOiJvblpyUTZ6M1U1eERCdFpmeENvSDdjYnBuTFRjIiwiZXhwIjoxNzU0MjE0NTI5fQ.UXYx80Fewg7OMO2yia3VPWh9FaCM-0hiTHavLxbnsMI&to_user_id=1'
+  const url='ws://localhost:9099'
+  //const url='wss://admin.22ies.com/ws-api'
+
+  const socket = new WebSocket(url+"/app/chat/ws?token="+token);
+  socket.onopen = () => {
+    console.info("登录成功");
+  };
+
+  socket.onmessage = (event) => {
+    console.log(event.data);
+    const d=JSON.parse(event.data)
+    appendMessage("<=="+JSON.stringify(d,null,2));
+  };
+
+  socket.onerror = (error) => {
+    console.error("WebSocket 错误:", error);
+    appendMessage("WebSocket 错误: " + error);
+  };
+
+  socket.onclose = () => {
+    console.log("WebSocket 连接已关闭");
+    appendMessage("WebSocket 连接已关闭");
+  };
+  function appendMessage(message) {
+    const contentElement = document.getElementById("content");
+    contentElement.innerHTML += `<p>${message}</p>`;
+  }
+  function sendMessage() {
+    const message = document.getElementById("msg").value;
+    socket.send(message);
+    appendMessage("==>" + message);
+  }
+
+</script>
+<body>
+<pre>
+  {
+  "session_id":"bdd029ec204e11f0b6d71e4b85f918b8",
+  "type":"md",
+  "content": "markdown内容或者file的连接",
+  "to_user_id": "1"
+}
+</pre>
+<textarea id="msg"></textarea>
+<hr/>
+<button onclick="sendMessage();">发送</button>
+<span id="content"></span>
+</body>
+</html>

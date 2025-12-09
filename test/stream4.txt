@@ -1,0 +1,1011 @@
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_calls": [{"name": "handoff_to_planner", "args": {}, "id": "call_ktkrpvebfo8hzl26ekym9yf0", "type": "tool_call"}], "tool_call_chunks": [{"name": "handoff_to_planner", "args": "", "id": "call_ktkrpvebfo8hzl26ekym9yf0", "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_calls": [{"name": "", "args": {}, "id": null, "type": "tool_call"}], "tool_call_chunks": [{"name": null, "args": "{\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "task", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_title", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "user", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "requ", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "irement", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "一份", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "is", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_m", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "issing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_key", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "true", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": ",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "missing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_p", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "rompt", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "请问", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "您", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "对", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "的具体", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "要求", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "是什么", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "？", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "例如", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "：", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期限", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "试用", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "工作", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "内容", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "薪酬", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "标准", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "等", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "。", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "locale", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "zh", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "-C", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "N", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "document", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_type", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "labor", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "contract", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\"}", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--2ce65fb3-f414-4890-ac11-f0b34f56df2c", "role": "assistant", "finish_reason": "tool_calls"}
+
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_calls": [{"name": "handoff_to_planner", "args": {}, "id": "call_9pe210qobr18dfzhxdx9r1jm", "type": "tool_call"}], "tool_call_chunks": [{"name": "handoff_to_planner", "args": "", "id": "call_9pe210qobr18dfzhxdx9r1jm", "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_calls": [{"name": "", "args": {}, "id": null, "type": "tool_call"}], "tool_call_chunks": [{"name": null, "args": "{\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "task", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_title", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "user", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "requ", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "irement", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "一份", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "is", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_m", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "issing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_key", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "true", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": ",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "missing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_p", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "rompt", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "请问", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "您", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "对", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "的具体", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "要求", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "是什么", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "？", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "例如", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "：", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期限", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "试用", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "工作", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "内容", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "薪酬", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "标准", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "等", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "。", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "locale", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "zh", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "-C", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "N", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "document", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_type", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "labor", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "contract", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\"}", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f54ea73a-0861-4119-bcfc-1801db1113a5", "role": "assistant", "finish_reason": "tool_calls"}
+
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_calls": [{"name": "handoff_to_planner", "args": {}, "id": "call_jzjw3u92yvkh072nrac2kulx", "type": "tool_call"}], "tool_call_chunks": [{"name": "handoff_to_planner", "args": "", "id": "call_jzjw3u92yvkh072nrac2kulx", "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_calls
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_calls": [{"name": "", "args": {}, "id": null, "type": "tool_call"}], "tool_call_chunks": [{"name": null, "args": "{\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "task", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_title", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "user", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "requ", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "irement", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "生成", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "一份", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "is", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_m", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "issing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_key", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "true", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": ",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "missing", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_info", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_p", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "rompt", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "请问", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "您", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "对", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "劳动合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "的具体", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "要求", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "是什么", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "？", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "例如", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "：", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "合同", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期限", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "试用", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "期", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "工作", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "内容", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "、", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "薪酬", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "标准", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "等", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "。", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "locale", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "zh", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "-C", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "N", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\",\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "document", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_type", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\":\"", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "labor", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "_", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "contract", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: tool_call_chunks
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "tool_call_chunks": [{"name": null, "args": "\"}", "id": null, "index": 0, "type": "tool_call_chunk"}]}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--53dce9ac-9505-4726-b64c-ddf0830afcb5", "role": "assistant", "finish_reason": "tool_calls"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "请问"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "您"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "对"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "劳动合同"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "的具体"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "要求"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "是什么"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "例如"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "：\n\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "1"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "合同"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期限"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "固定"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期限"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "（"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "如"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "1"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "年"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "、"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "3"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "年"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "）"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "或无"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "固定"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期限"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "2"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "试用"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "是否需要"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "约定"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "试用"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "试用"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "期"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "时长"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "3"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工作"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "内容"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "具体"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "岗位"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "职责"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "或"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工作"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "内容"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "描述"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "。\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "4"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "薪酬"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "标准"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "基本"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工资"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "、"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "奖金"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "、"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "补贴"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "等"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "具体"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "金额"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "或"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "计算"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "方式"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "。\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "5"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工作时间"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "标准"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工时"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "制"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "、"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "综合"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "计算"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工时"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "制"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "或"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "不定"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "时"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "工作"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "制"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "6"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "."}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": " **"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "其他"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "条款"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "**"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "："}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "是否需要"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "竞"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "业"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "限制"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "、"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "保密"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "协议"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "等"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "特殊"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "条款"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "？\n\n"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "请"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "提供"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "更多"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "细节"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "，"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "以便"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "为您"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "生成"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "符合"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "需求的"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "劳动合同"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "content": "。"}
+
+event: message_chunk
+data: {"thread_id": "485546de477711f096ddacde48001122", "agent": "coordinator", "id": "run--f255ae70-ce7f-46c1-ba30-34533a777e59", "role": "assistant", "finish_reason": "stop"}
+
